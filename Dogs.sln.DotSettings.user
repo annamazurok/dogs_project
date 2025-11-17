@@ -1,0 +1,7 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=bc6acb06_002Dfceb_002D4a08_002D90ca_002D38eb0c12ad44/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="GetAsync_ShouldReturnAll_WhenNoParamsProvided" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;xUnit::5426F291-8EAF-4B7B-A9DF-1EB2CD03B162::net8.0::Application.Tests.CommandValidators.CreateDogCommandValidatorTests&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::5426F291-8EAF-4B7B-A9DF-1EB2CD03B162::net8.0::Application.Tests.Commands.CreateDogCommandHandlerTests&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
